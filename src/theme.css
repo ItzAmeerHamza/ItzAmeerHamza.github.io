@@ -1200,3 +1200,22 @@ tr.on .att-q { color: var(--text); }
 .lake-logos > *, .lake-logos .lockup { flex-shrink: 0; }
 .lake-logos a { border-bottom: 0; }
 .lake-logos .lockup-alyson { height: auto; padding: 5px 12px 5px 6px; }
+/* The FAST seal is circular: no square frame, just a round white backing so the blue "nu" stays readable on the BIOS blue. */
+.bios-vendor { background: #fff; border: 0; padding: 4px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(255,255,255,.25), 0 6px 18px rgba(0,0,0,.35); line-height: 0; }
+.bios-vendor img { height: 96px; width: 96px; border-radius: 50%; }
+/* Connectors carries the longest label: give it more room and let every label wrap inside its box. */
+.med-node { overflow: hidden; overflow-wrap: normal; word-break: normal; }
+.med-node span { white-space: normal; line-height: 1.35; }
+.med-0 { flex-grow: 1.45; }
+.med-pipe { flex-basis: 34px; }
+
+/* When the flow's column is too narrow for four boxes, stack it top to bottom instead of squeezing words. */
+.lake .cell-body { container-type: inline-size; }
+@container (max-width: 470px) {
+  .medallion { flex-direction: column; }
+  .med-node { flex: none; flex-direction: row; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .med-pipe { flex-basis: 26px; justify-content: flex-start; padding-left: 50%; }
+  .med-pipe::before { left: 50%; right: auto; top: 2px; bottom: 2px; width: 2px; height: auto; }
+  .med-pipe i { display: none; }
+  .med-pipe em { position: static; margin-left: 10px; }
+}

@@ -413,7 +413,7 @@ The unified layers are responsible for serving data
 to clients and analysts.`,
     // The medallion flow drawn in the window.
     flow: [
-      ['Connectors', '30+ · SMS · email'],
+      ['30+ connectors', 'SMS · email'],
       ['Landing zone', 'raw data'],
       ['Unified zone', 'Iceberg tables'],
       ['Analysts', 'and clients'],
